@@ -1139,6 +1139,7 @@ Defaults to `false`. Only platforms whose adapter implements `delete_message` ho
 - [Google Chat Setup](google_chat.md)
 - [WhatsApp Setup](whatsapp.md)
 - [WhatsApp Business Cloud API Setup](whatsapp-cloud.md)
+- [How WhatsApp integration works](whatsapp-integration-deep-dive.md)
 - [Signal Setup](signal.md)
 - [SMS Setup (Twilio)](sms.md)
 - [Email Setup](email.md)
